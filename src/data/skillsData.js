@@ -6,6 +6,7 @@
     'Twin Motion',
     'Adobe Photoshop',
     'Microsoft Office',
+    'Artificial Intelligence'
     
 ]
 

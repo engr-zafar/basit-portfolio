@@ -6,6 +6,7 @@ import googleSketchup from '../assets/svg/skills/sketchup-icon.svg'
  import lumion from '../assets/svg/skills/Lumion.svg'
  import twinMotion from '../assets/svg/skills/twinMotion.svg'
  import adobePhotoshop from '../assets/svg/skills/adobe-photoshop-icon.svg'
+ import aiImage from '../assets/svg/skills/ai-svgrepo-com.svg'
 
 
 
@@ -26,6 +27,8 @@ export const skillsImage = (skill) => {
             return adobePhotoshop;
         case 'microsoft office':
             return microsoftoffice; 
+        case 'artificial intelligence':
+             return aiImage; 
 
         default:
             break;
