@@ -3,7 +3,7 @@ import resume from '../assets/pdf/Abdul_Basit_Resume.pdf'
 export const headerData = {
     name: 'Abdul Basit Khan',
     title: "Architect",
-    desciption:"There wasn’t a shadow on the wall, but that wasn’t what held her gaze. It was the structure. The quiet strength that isn’t seen at first, yet defines everything. She sensed what was coming and trusted the design was ready",
+    desciption:"Architecture begins before it is seen.In structure, proportion, and purpose.Every project is designed with clarity, balance, and long-term use in mind.",
     resumePdf: resume,
     image: '/myphoto.png',
 }

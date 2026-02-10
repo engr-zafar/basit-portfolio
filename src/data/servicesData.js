@@ -1,8 +1,8 @@
 /* eslint-disable */
-import { BiShoppingBag, BiPencil } from "react-icons/bi";
-import { BsCodeSlash, BsClipboardData } from "react-icons/bs";
-import { AiOutlineMail, AiFillAudio } from "react-icons/ai";
-import { FaInternetExplorer,  FaChalkboardTeacher, FaCameraRetro, FaPinterest, FaVideo, FaTabletAlt, FaRegNewspaper } from "react-icons/fa";
+
+import { Md3DRotation, MdArchitecture } from "react-icons/md";
+import { SiInternetarchive } from "react-icons/si";
+
 
  
 
@@ -10,17 +10,17 @@ export const servicesData = [
     {
         id: 1,
         title: 'Architecture ',
-        icon: <BiShoppingBag/>
+        icon: <MdArchitecture />
     },
     {
         id: 2,
         title: 'Interior ',
-        icon: <BiPencil /> 
+        icon: <SiInternetarchive />
     },
     {
         id: 3,
         title: 'Animation',
-        icon: <AiOutlineMail />
+        icon: <Md3DRotation/>
     },
    
    
