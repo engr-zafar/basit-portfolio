@@ -41,7 +41,11 @@ function SingleProject({ id, name, desc, tags, code, demo, image, theme }) {
                         {name}
                     </h2>
 
-                    <div className="projectImageSlider">
+                    <div className="projectImageSlider" 
+                             onClick={(e) => e.stopPropagation()}
+                             onTouchStart={(e) => e.stopPropagation()}
+                             onTouchMove={(e) => e.stopPropagation()}
+                              onTouchEnd={(e) => e.stopPropagation()}>
                         {!showDesc && (
                             <button
                                 type="button"
@@ -54,9 +58,12 @@ function SingleProject({ id, name, desc, tags, code, demo, image, theme }) {
                         )}
 
                         <img
-                            src={currentImage ? currentImage : placeholder}
-                            alt={name}
-                            style={{ borderRadius: '10px' }}
+                             src={currentImage || placeholder}
+                             alt={name}
+                             style={{ borderRadius: '10px' }}
+                             draggable={false}
+                             onClick={(e) => e.stopPropagation()}
+                             onTouchStart={(e) => e.stopPropagation()}
                         />
 
                         {!showDesc && (
