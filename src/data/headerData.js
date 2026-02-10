@@ -5,5 +5,5 @@ export const headerData = {
     title: "Architect",
     desciption:"Architecture begins before it is seen.In structure, proportion, and purpose.Every project is designed with clarity, balance, and long-term use in mind.",
     resumePdf: resume,
-    image: '/myphoto.png',
+    image: '/picture.jpeg',
 }

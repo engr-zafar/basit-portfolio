@@ -94,9 +94,7 @@
     transition: transform 0.5s 0.3s;
 }
 
-.singleProject:hover .project--showcaseBtn a:nth-child(2) {
-    transform: translateX(-140px) scale(1.1) !important;
-}
+
 
 
 .singleProject .project--desc{
@@ -137,9 +135,7 @@
     padding: 0.825rem;
 }
   
-.singleProject:hover .project--lang{
-    transform: translateX(0);
-}
+
 
 .project--lang > span {
     font-family: var(--primaryFont);
