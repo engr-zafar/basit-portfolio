@@ -9,16 +9,12 @@ import { headerData } from '../../data/headerData';
 import { socialsData } from '../../data/socialsData';
 
 import {
-    FaTwitter,
     FaLinkedin,
-    FaGithub,
-    FaYoutube,
-    FaBlogger,
     FaFacebook,
 } from 'react-icons/fa';
 
 function Landing() {
-    const { theme, drawerOpen } = useContext(ThemeContext);
+    const { theme } = useContext(ThemeContext);
 
     const useStyles = makeStyles((t) => ({
         resumeBtn: {
