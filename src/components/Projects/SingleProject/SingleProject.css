@@ -44,7 +44,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-}
+    touch-action: manipulation;
+  }
 
 .projectImageSlider > img {
     width: 100%;
@@ -169,10 +170,4 @@
   
   .projectImageSlider-btn {
     touch-action: manipulation;
-  }
-  
-  @media (hover: hover) {
-    .singleProject {
-      cursor: pointer;
-    }
   }
