@@ -160,3 +160,19 @@
 .projectDescBtn:hover {
     background: rgba(0, 0, 0, 0.18);
 }
+
+.projectImageSlider img {
+    user-select: none;
+    -webkit-user-drag: none;
+    touch-action: pan-y;
+  }
+  
+  .projectImageSlider-btn {
+    touch-action: manipulation;
+  }
+  
+  @media (hover: hover) {
+    .singleProject {
+      cursor: pointer;
+    }
+  }
